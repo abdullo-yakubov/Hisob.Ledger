@@ -1,0 +1,24 @@
+<Project>
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AnalysisLevel>latest</AnalysisLevel>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <Deterministic>true</Deterministic>
+    <ContinuousIntegrationBuild Condition="'$(CI)' == 'true'">true</ContinuousIntegrationBuild>
+  </PropertyGroup>
+
+  <!-- NuGet metadata (applies to packable projects only) -->
+  <PropertyGroup>
+    <Authors>abdullo-yakubov</Authors>
+    <Description>Double-entry ledger for .NET and PostgreSQL: balanced entries, reversals instead of deletes, idempotent posting, auditable balances.</Description>
+    <PackageTags>ledger;double-entry;accounting;postgresql;fintech</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <VersionPrefix>0.1.0</VersionPrefix>
+    <VersionSuffix>alpha</VersionSuffix>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+</Project>

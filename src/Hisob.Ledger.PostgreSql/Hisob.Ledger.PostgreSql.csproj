@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <IsPackable>true</IsPackable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <RootNamespace>Hisob.Ledger.PostgreSql</RootNamespace>
+    <Description>PostgreSQL storage for Hisob.Ledger: append-only journal, database-enforced invariants, row-level security.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Hisob.Ledger\Hisob.Ledger.csproj" />
+    <PackageReference Include="Npgsql" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Schema\*.sql" LogicalName="Hisob.Ledger.Schema.%(Filename)%(Extension)" />
+    <InternalsVisibleTo Include="Hisob.Ledger.IntegrationTests" />
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>

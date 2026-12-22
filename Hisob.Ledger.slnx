@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Hisob.Ledger/Hisob.Ledger.csproj" />
+    <Project Path="src/Hisob.Ledger.PostgreSql/Hisob.Ledger.PostgreSql.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Hisob.Ledger.Tests/Hisob.Ledger.Tests.csproj" />
+    <Project Path="tests/Hisob.Ledger.IntegrationTests/Hisob.Ledger.IntegrationTests.csproj" />
+  </Folder>
+</Solution>
